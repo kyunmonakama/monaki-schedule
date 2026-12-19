@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#171426"><title>モナカマ検定 | ガチ勢クイズ</title>
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--bg:#171426;--panel:#242034;--ink:#fff8e9;--muted:#bdb6cb;--yellow:#ffde58;--pink:#ff87b8;--blue:#80baff;--orange:#ff9b5c}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#4c3562 0,transparent 53%),var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;min-height:100dvh;line-height:1.6}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;cursor:pointer;color:inherit;border:0}button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}button:disabled{cursor:default}a{color:var(--blue)}main{width:min(100%,660px);margin:auto;padding:22px 20px 35px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.wordmark{letter-spacing:.12em;font-size:13px;font-weight:900}.dots{display:flex;gap:5px}.dots i{width:9px;height:9px;border-radius:50%;display:block}.quiet{background:transparent;color:var(--muted);font-size:14px;padding:6px 0}.hero{position:relative;text-align:center;padding:37px 10px 30px;isolation:isolate;border:1px solid #ffffff20;border-radius:30px;background:linear-gradient(150deg,#38294b,#241e34);overflow:hidden;box-shadow:0 14px 46px #0004}.hero:before,.hero:after{content:"";position:absolute;width:220px;height:290px;transform:rotate(32deg);z-index:-1;filter:blur(5px);opacity:.18;background:linear-gradient(#ffde58,transparent);top:-137px;left:-95px}.hero:after{left:auto;right:-95px;background:linear-gradient(#ff87b8,transparent);transform:rotate(-32deg)}.stars{color:var(--yellow);font-size:25px;letter-spacing:12px;margin-left:12px}.eyebrow{color:var(--yellow);font-size:13px;letter-spacing:.18em;font-weight:900;margin:9px 0}.hero h1{font-size:clamp(40px,10vw,60px);font-weight:1000;line-height:1.12;margin:0;letter-spacing:-.07em;text-shadow:0 4px #08060d,0 0 32px #ffe35a25}.hero h1 span{display:block;color:var(--yellow);font-size:.72em;letter-spacing:.02em;margin-top:8px}.hero p{color:var(--muted);font-size:14px;margin:16px auto 0}.section-title{font-size:14px;color:var(--muted);font-weight:700;letter-spacing:.05em;margin:24px 0 10px}.cats{display:grid;grid-template-columns:1fr 1fr;gap:9px}.pick{display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid #ffffff16;border-radius:15px;padding:14px 12px;text-align:left;font-size:15px;font-weight:800;min-width:0}.cat-icon{font-size:20px}.pick.active{background:#ffde5815;border-color:var(--yellow);color:var(--yellow)}.pick small{display:block;color:var(--muted);font-size:12px;font-weight:500}.segments{display:flex;gap:8px}.segments button{background:var(--panel);flex:1;border:1px solid #ffffff16;border-radius:13px;padding:11px 0;font-weight:800}.segments button.active{border-color:var(--yellow);color:var(--yellow);background:#ffde5815}.primary{background:var(--yellow);color:#201829;width:100%;border-radius:16px;padding:16px;font-weight:1000;font-size:18px;box-shadow:0 5px 0 #ba9331;transition:transform .15s;margin-top:22px}.primary:active{transform:translateY(4px);box-shadow:0 1px 0 #ba9331}.secondary{background:#302842;border-radius:14px;padding:13px 18px;font-weight:800;border:1px solid #ffffff1e;width:100%;margin-top:12px}.records{margin-top:24px;display:flex;justify-content:space-between;align-items:center;background:#201b2c;border:1px solid #ffffff15;padding:12px 15px;border-radius:14px;color:var(--muted);font-size:14px}.records b{color:var(--yellow)}footer{text-align:center;color:#aaa2b9;font-size:12px;margin-top:25px}.stats{display:flex;justify-content:space-between;align-items:flex-end;margin:15px 0 10px}.stats b{font-size:24px;color:var(--yellow);line-height:1}.stats small{color:var(--muted);font-size:13px;display:block}.bar{height:7px;background:#40374f;border-radius:9px;overflow:hidden}.bar>span{display:block;background:linear-gradient(90deg,var(--orange),var(--yellow));height:100%;border-radius:9px;transition:width .3s}.question{background:linear-gradient(140deg,#302941,#252036);border:1px solid #ffffff20;border-radius:24px;margin:20px 0 16px;padding:22px 19px;min-height:154px;box-shadow:0 10px 25px #0002}.tag{font-size:12px;font-weight:800;color:var(--pink);letter-spacing:.08em}.question h2{font-size:clamp(21px,5.8vw,29px);line-height:1.45;margin:9px 0 0;overflow-wrap:anywhere}.options{display:grid;gap:10px}.answer{display:flex;align-items:center;text-align:left;gap:13px;background:#272137;border:1px solid #ffffff22;border-radius:16px;padding:14px;min-height:63px;font-size:16px;font-weight:700;line-height:1.43;overflow-wrap:anywhere}.answer .letter{flex:0 0 32px;height:32px;border-radius:9px;display:grid;place-items:center;background:#413751;color:#dfd8ed;font-size:14px;font-weight:900}.answer:not(:disabled):hover{border-color:var(--yellow)}.answer.correct{background:#183e37;border-color:#64e2a3;color:#d5ffe9}.answer.correct .letter{background:#64e2a3;color:#163427}.answer.wrong{background:#512d42;border-color:#ff8eab;color:#ffe2eb}.answer.wrong .letter{background:#ff8eab;color:#4d1630}.answer.dim{opacity:.55}.feedback{margin-top:16px;border-radius:17px;background:#251f34;padding:17px 18px;border-left:4px solid #64e2a3}.feedback.bad{border-color:#ff8eab}.feedback strong{font-size:19px;color:#64e2a3}.feedback.bad strong{color:#ff8eab}.feedback p{margin:6px 0;font-size:15px}.feedback a{font-size:12px}.result{text-align:center;border:1px solid #ffffff20;background:radial-gradient(ellipse at top,#493950,#262037 70%);padding:27px 18px;border-radius:25px}.result .medal{font-size:60px;line-height:1.2}.result h2{color:var(--yellow);font-size:29px;margin:8px 0}.score{font-size:64px;font-weight:1000;color:var(--yellow);line-height:1.15}.score span{font-size:24px;color:var(--muted)}.result p{margin:12px 0}.summary{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:17px}.summary>div{border-radius:14px;background:#171426;padding:12px;font-size:13px;color:var(--muted)}.summary b{display:block;color:white;font-size:21px}.review{display:grid;gap:10px;margin-top:14px}.review article{background:var(--panel);border:1px solid #ffffff16;border-radius:14px;padding:14px}.review h3{margin:0 0 8px;font-size:16px}.review p{font-size:14px;margin:4px 0}.review .miss{color:#ff9cb7}.review .right{color:#85eeb4}.review a{font-size:12px}.confetti{position:fixed;top:-20px;width:8px;height:13px;pointer-events:none;animation:fall 1.8s ease-in forwards;z-index:10}@keyframes fall{to{transform:translate(var(--drift),110vh) rotate(720deg);opacity:0}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}@media(min-width:600px){main{padding-top:34px}.hero{padding-top:48px;padding-bottom:40px}.cats{grid-template-columns:repeat(2,1fr)}} 
+</style></head><body><main><header class="top"><div class="wordmark">MONAKAMA QUIZ</div><div class="dots" aria-hidden="true"><i style="background:var(--yellow)"></i><i style="background:var(--orange)"></i><i style="background:var(--blue)"></i><i style="background:var(--pink)"></i></div></header><div id="app"></div><footer>非公式ファンメイドゲーム · 2026.12.19時点の公開情報・取材記事 · v1.2</footer></main>
+<script>
+const P='https://monaki.jp/news/2/', D='https://www.crownrecord.co.jp/s/c01/artist/monaki/discography?ct=ryuko&ima=3046', T='https://monaki.jp/news/detail/78925', R='https://monaki.jp/news/detail/98420', S='https://monaki.jp/news/detail/97343', Y='https://www.youtube.com/channel/UC6OoyB9vFqdCvnpEuQ4ZyTg', F='https://monaki.jp/news/detail/86123', N='https://www.crownrecord.co.jp/s/c01/artist/monaki/news?ima=0456', C='https://monaki.jp/news/detail/98417', E='https://monaki.jp/live_information/detail/41089';
+const bank=[];
+const add=(cat,q,a,wrong,why,url)=>bank.push({cat,q,a,wrong,why,url});
+add('member','おヨネが公式プロフィールに記載している「太鼓の達人」の段位は？','9段',['7段','8段','10段'],'公式プロフィールでは段位道場9段。',P);
+add('member','おヨネの出身地は大阪府の何市？','寝屋川市',['枚方市','守口市','吹田市'],'おヨネは寝屋川市出身。',P);
+add('member','じんがエレクトーンを始めたのは何歳のとき？','3歳',['4歳','5歳','7歳'],'3歳でエレクトーンを始めた。',P);
+add('member','じんが2011年のテニミュで演じた役は？','大石秀一郎',['菊丸英二','不二周助','手塚国光'],'2ndシーズンで大石秀一郎役を演じた。',P);
+add('member','ケンケンが演じたジュウオウエレファントの変身前の名前は？','タスク',['レオ','大和','アム'],'「動物戦隊ジュウオウジャー」でタスク役。',P);
+add('member','サカイJr.が生まれたアメリカの州は？','テキサス州',['カリフォルニア州','フロリダ州','ニューヨーク州'],'テキサス生まれ、東京育ち。',P);
+add('member','4人のうち公式プロフィールの血液型がAB型なのは？','じん',['おヨネ','サカイJr.','ケンケン'],'じんはAB型。',P);
+add('member','身長177.5cmと記載されているメンバーは？','ケンケン',['じん','おヨネ','サカイJr.'],'ケンケンの公称身長は177.5cm。',P);
+add('member','サカイJr.が卒業した大学院は？','千葉大学',['東京大学','横浜国立大学','筑波大学'],'千葉大学の工学系大学院を首席で卒業。',P);
+add('member','ケンケンの映画初主演作は？','花は咲くか',['恋は雨上がりのように','ひだまりが聴こえる','青の帰り道'],'2018年の映画「花は咲くか」。',P);
+add('member','おヨネが大学時代に所属していたのは？','アカペラサークル',['軽音楽部','演劇部','吹奏楽部'],'大学時代はアカペラに取り組んでいた。',P);
+add('member','ケンケンがジュノン・スーパーボーイ・コンテストのファイナリストになった年は？','2014年',['2012年','2015年','2016年'],'2014年、高校在学中のこと。',P);
+add('member','じんが演じたトッキュウジャーの戦士は何号？','2号',['1号','3号','4号'],'トッキュウ2号・トカッチ役。',P);
+add('member','サカイJr.の公式プロフィールにある特技の組み合わせは？','プレゼンとジャグリング',['料理と手品','作曲とダンス','書道とピアノ'],'技術系の経歴だけでなく、特技としてこの2つが掲載されている。',P);
+add('member','誕生日が2月26日のメンバーは？','じん',['おヨネ','ケンケン','サカイJr.'],'じんの誕生日は2月26日。',P);
+add('music','デビューシングルBタイプのカップリングは？','ねがい',['こんなもんじゃねぇ','すみなすものは心なりけり','キミとボク'],'Bタイプには「ねがい」が収録。',D);
+add('music','「ねがい」の作曲者は？','向井浩二',['岩崎貴文','渡辺徹','酒井一圭'],'作曲は向井浩二、編曲は猪股義周。',D);
+add('music','追撃盤C・Dタイプの発売日は？','2026年7月29日',['2026年7月22日','2026年8月5日','2026年6月24日'],'デビューシングル追撃盤は7月29日発売。',D);
+add('music','「すみなすものは心なりけり」が入っているのは何タイプ？','Cタイプ',['Aタイプ','Bタイプ','Dタイプ'],'追撃盤のCタイプ。',D);
+add('music','「すみなすものは心なりけり」の作曲担当は？','渡辺徹',['向井浩二','岩崎貴文','猪股義周'],'渡辺徹が作曲・編曲を担当。',D);
+add('music','HYPER TSUKKOMI ENERGY VIBES版の編曲担当は？','渡辺徹',['岩崎貴文','猪股義周','向井浩二'],'Dタイプのアレンジ版は渡辺徹が編曲。',D);
+add('music','デビューシングルAタイプの品番は？','CRCN-8829',['CRCN-8830','CRCN-8849','CRCN-8850'],'Aタイプは8829、Bタイプは8830。',D);
+add('music','追撃盤Dタイプの品番は？','CRCN-8850',['CRCN-8849','CRCN-8830','CRCN-8894'],'Dタイプの品番はCRCN-8850。',D);
+add('music','1stツアーBlu-rayの発売日は？','2026年11月25日',['2026年11月18日','2026年12月2日','2026年11月11日'],'初の映像作品は11月25日発売。',D);
+add('music','1stツアーBlu-rayの品番は？','CRXP-10019',['CRXP-10018','CRXP-10020','CRCN-10019'],'Blu-rayの品番はCRXP-10019。',D);
+add('music','2ndシングルBタイプのカップリング曲の作曲者は？','ナカムラジュンキ',['岩崎貴文','向井浩二','渡辺徹'],'「ぐー☆すか☆ぴー☆」の作曲はナカムラジュンキ。',D);
+add('music','2ndシングルCタイプの品番は？','CRCN-8896',['CRCN-8894','CRCN-8895','CRCN-8850'],'CタイプはCRCN-8896。',D);
+add('music','2ndシングルは何タイプ同時発売予定？','3タイプ',['2タイプ','4タイプ','5タイプ'],'2027年1月13日にA・B・Cの3種類を発売予定。',S);
+add('music','「日清中華 辣椒担々麺」のCMに替え歌が起用された曲は？','GENKAI LOVE',['ギュっギュっGyuっ','ぐー☆すか☆ぴー☆','こんなもんじゃねぇ'],'GENKAI LOVEは2ndシングルCタイプ。',S);
+add('music','アイリスのお茶のCMソングとなった曲は？','ギュっギュっGyuっ',['GENKAI LOVE','ねがい','ぐー☆すか☆ぴー☆'],'2ndシングルAタイプの曲。',S);
+add('live','1st Zeppツアーの初日会場は？','Zepp Namba',['Zepp Nagoya','Zepp Haneda','Zepp DiverCity'],'8月18日に大阪、翌19日に名古屋、24日に東京。',T);
+add('live','1stツアーの東京公演は何月何日？','8月24日',['8月18日','8月19日','8月25日'],'東京公演は8月24日、Zepp Haneda。',T);
+add('live','1stツアーの大阪公演の開演時刻は？','18:30',['18:00','19:00','19:30'],'大阪公演の告知上の開演は18:30。',T);
+add('live','1stツアーの2階指定席の告知価格は？','7,700円',['6,600円','7,000円','8,800円'],'2階指定は7,700円、ドリンク代別。',T);
+add('live','1stツアーのFC先行受付開始日は？','5月12日',['5月11日','5月15日','5月24日'],'5月12日正午から受付開始。',T);
+add('live','8月3日のめざましWANGANフェスの会場は？','豊洲PIT',['Zepp Haneda','Spotify O-EAST','東京国際フォーラム'],'豊洲PITでのめざましライブ。',E);
+add('live','8月3日のめざましライブを独占配信したサービスは？','FOD',['Hulu','ABEMA','U-NEXT'],'公式発表ではFODで独占配信。',F);
+add('live','8月3日のめざましライブの通常チケット代は？','7,000円',['6,600円','7,700円','8,000円'],'告知価格は7,000円。',E);
+add('live','1stツアーBlu-rayの特典映像は何？','ツアードキュメント',['MV撮影メイキング','オーディション全編','ファンミーティング映像'],'特典は1stツアーのドキュメント映像。',D);
+add('media','YouTubeの「モナキ誕生 密着ドキュメンタリー」第1回の公開日は？','2026年1月12日',['2026年1月9日','2026年1月19日','2026年2月2日'],'1月12日21時に第1回公開と発表。',N);
+add('media','モナキのお披露目が行われた日は？','2025年11月26日',['2025年11月24日','2025年12月8日','2026年1月9日'],'公式YouTubeのドキュメンタリー説明に2025年11月26日と記載。',Y);
+add('media','モナキのメジャーデビュー日が発表されたのはいつ？','2026年1月9日',['2026年1月12日','2026年1月24日','2025年11月26日'],'日本クラウンの2026年1月9日付発表。',N);
+add('media','「モナキのオールナイトニッポン0」で毎週出演すると公式発表された2人は？','サカイJr.・ケンケン',['おヨネ・じん','じん・サカイJr.','おヨネ・ケンケン'],'サカイJr.とケンケンが毎週出演、おヨネとじんは定期的に登場。',R);
+add('media','「モナキのオールナイトニッポン0」の放送開始時刻は？','月曜27時',['月曜25時','火曜27時','土曜25時'],'月曜深夜27時（火曜午前3時）から。',R);
+add('media','「モナキのオールナイトニッポン0」の公式ハッシュタグは？','#モナキANN0',['#モナキANN','#モナキラジオ','#MONAKIANN0'],'公式告知には #モナキANN0 と記載。',R);
+add('media','「冠モナキ」の放送局は？','テレビ朝日',['日本テレビ','TBS','フジテレビ'],'テレビ朝日の冠レギュラー番組。',C);
+add('media','グループ結成のきっかけとなったオーディションの名前は？','セカンドチャンスオーディション',['ネクストスターオーディション','純烈ジュニアオーディション','リスタートオーディション'],'酒井一圭主催のセカンドチャンスオーディション。',P);
+const J='https://j7p.jp/184818', BOSS='https://boss-movie.jp/news/news01.html', JUNON='https://www.junon-tv.jp/articles/4360', MEZA='https://mezamashi.media/articles/-/330886', TIK='https://monaki.jp/news/detail/83521', TIK2='https://newsroom.tiktok.com/tiktok-trend-awards-2026?lang=ja-JP', SUM='https://monaki.jp/live_information/detail/40883', YAT='https://monaki.jp/live_information/detail/38585', ASIA='https://monaki.jp/live_information/detail/39157', HAL='https://monaki.jp/news/detail/82977', WAI='https://monaki.jp/live_information/detail/44349', MOV='https://monaki.jp/news/detail/92369', FANF='https://monaki.jp/live_information/detail/43956', XMAS='https://monaki.jp/live_information/detail/44593', SUMIDA='https://monaki.jp/live_information/detail/39946', TB='https://monaki.jp/news/detail/81281', RECO='https://monaki.jp/news/detail/97168', LULU='https://monaki.jp/news/detail/86603', KOU='https://thetv.jp/news/detail/1457421/', GAME='https://prtimes.jp/main/html/rd/p/000000684.000071247.html', DAM='https://newsdig.tbs.co.jp/articles/-/3149521?display=1', TALK='https://monaki.jp/news/detail/99337', TWO='https://monaki.jp/news/detail/98660', FRI='https://friday.kodansha.co.jp/article/486600';
+add('episode','2026年11月の女性セブンの取材で、おヨネが一番好きな調味料に挙げたのは？','塩',['こしょう','しょうゆ','ダシダ'],'おヨネは塩を1位、こしょうを2位、ダシダを3位と回答した。',J);
+add('episode','2026年11月の女性セブンの取材で、サカイJr.が好きな建物の第1位に選んだのは？','東京駅',['なんばパークス','根津美術館','東京タワー'],'建築好きのジュニ様は東京駅をトップに選んだ。',J);
+add('episode','2026年11月の女性セブンの取材で、ケンケンが一番好きなラーメンとして挙げたのは？','博多ラーメン',['家系ラーメン','二郎系ラーメン','札幌みそラーメン'],'福岡出身のケンケンは博多ラーメンを1位に選んだ。',J);
+add('episode','2026年11月の女性セブンの取材で、じんが体育祭について語った思い出は？','目立たない競技を選んでいた',['毎年リレーのアンカーだった','応援団長を務めた','組体操の頂点にいた'],'運動が苦手で、なるべく目立たないように参加していたそう。',J);
+add('episode','2026年11月の女性セブンの取材で、おヨネがサカイJr.と一緒に作って配りたいと話したお菓子は？','マカロン',['クッキー','カヌレ','ドーナツ'],'ハロウィーンの話題に関連して、マカロン作りを提案していた。',J);
+add('episode','2026年11月の女性セブンの取材で、サカイJr.が自分の仮装候補として挙げたジブリのキャラクターは？','ハウル',['アシタカ','ハク','ポルコ'],'ファンから似合うと言われたハウルを選んでいた。',J);
+add('episode','映画「BOSS／ボス」の公式コメントで、おヨネが大学時代につけられていたと明かしたあだ名は？','ボス',['隊長','先生','ヨネ様'],'映画の題名とも偶然つながる、大学時代のニックネーム。',BOSS);
+add('episode','2026年8月のめざましライブで、サカイJr.が会場のどんなところを気にしていた？','柱のない大空間の構造',['ステージの照明の色','客席の椅子の材質','楽屋の壁紙の柄'],'建築士らしく、柱のないホールがどう支えられているかに興味を示した。',MEZA);
+add('episode','2026年8月のめざましライブの自己紹介で、おヨネがペペロンチーノの素を絡めたと話した冷凍食品は？','うどん',['チャーハン','焼きそば','餃子'],'にんにく好きのエピソードとして冷凍うどんを挙げた。',MEZA);
+add('episode','2026年5月のJUNONの取材で、ケンケンの真顔を見たじんは、どんな状態だと説明した？','次のことを考えている',['眠くなる直前','怒っている','振り付けを忘れている'],'考えることに集中しているため表情まで気が回らないと説明した。',JUNON);
+add('episode','2026年5月発売のJUNON7月号の取材で、おヨネが人生で初めて挑戦したと語った髪型は？','おかっぱ',['丸刈り','金髪のロングヘア','リーゼント'],'初めてのおかっぱが自分になじんだと話した。',JUNON);
+add('episode','2026年11月のFRIDAY取材で、髪型が目立つおヨネと歩くとき、ケンケンがしていると冗談を言ったことは？','マネージャーのふり',['観光客のふり','弟のふり','カメラマンのふり'],'街でおヨネが気づかれやすいため、マネージャー役を装うという話。',FRI);
+add('episode','2026年11月のFRIDAYの取材で、じんが夜中にケンケンへ電話した際、ケンケンが出なかった理由は？','ゲームをしていた',['料理をしていた','映画を見ていた','ランニング中だった'],'じんが電話したとき、ケンケンはゲーム中だったそう。',FRI);
+add('episode','2026年12月10日のDAM年間カラオケランキング発表会で、おヨネがサカイJr.に歌ってほしいとリクエストした曲は？','もののけ姫',['君をのせて','となりのトトロ','カントリー・ロード'],'おヨネの無茶ぶりでサカイJr.が歌に挑戦したと報じられた。',DAM);
+
+add('music','デビューシングルAタイプのカップリングは？','こんなもんじゃねぇ',['ねがい','キミとボク','すみなすものは心なりけり'],'Aタイプには「こんなもんじゃねぇ」が入っている。',D);
+add('music','「ねがい」の編曲を担当したのは？','猪股義周',['岩崎貴文','渡辺徹','ナカムラジュンキ'],'編曲は猪股義周。',D);
+add('music','モナキの1stツアーBlu-rayに2曲目として収録されている曲は？','キミとボク',['星降る街角','桜坂','ねがい'],'収録曲順の2番目は「キミとボク」。',D);
+add('music','1stツアーBlu-rayで「ラブユー東京」の直後に収録されている曲は？','YAH YAH YAH',['渋谷で5時','学園天国','想い出がいっぱい'],'7番目の「ラブユー東京」に続く8曲目。',D);
+add('music','1stツアーBlu-rayの収録リストで「学園天国」の直後にある曲は？','すみなすものは心なりけり',['ねがい','こんなもんじゃねぇ','渋谷で5時'],'11曲目が「学園天国」、12曲目が「すみなすものは心なりけり」。',D);
+add('music','2ndシングル「愛と言う名のGloryDay」の発売予定日は？（2026年12月発表時点）','2027年1月13日',['2027年1月12日','2027年1月20日','2027年2月3日'],'公式発表では2027年1月13日発売。',S);
+add('music','「ぐー☆すか☆ぴー☆」で酒井一圭と共同で作詞したのは？','Mio Aoyama',['岩崎貴文','猪股義周','向井浩二'],'作詞クレジットにはMio Aoyama（Blue Bird’s Nest）も記載されている。',D);
+add('music','「GENKAI LOVE」の作詞・作曲・編曲を全て担当したのは？','岩崎貴文',['酒井一圭','向井浩二','渡辺徹'],'公式の楽曲クレジットでは3つとも岩崎貴文が担当。',D);
+
+add('live','2026年7月の六本木SUMMER FES音楽ライブを独占生配信したサービスは？','TELASA',['FOD','ABEMA','Lemino'],'テレビ朝日のサマフェスではTELASAで生配信された。',SUM);
+add('live','2026年7月18日の六本木SUMMER FESのモナキ公演は何回予定されていた？','2回',['1回','3回','4回'],'15時と19時の2公演。',SUM);
+add('live','2026年のやついフェスで、モナキが出演したステージは？','O-EAST MAIN STAGE',['O-WEST','O-nest','clubasia'],'6月21日、O-EASTのメインステージに出演。',YAT);
+add('live','ASIA CULTURE FESTIVAL 2026の会場は？','東京ガーデンシアター',['豊洲PIT','横浜アリーナ','Zepp Haneda'],'6月9日に東京ガーデンシアターで開催。',ASIA);
+add('live','2026年ハロウィンワンマンが開催された日は？','10月27日',['10月24日','10月29日','10月31日'],'10月27日に豊洲PITで開催されたワンマン。',HAL);
+add('live','2026年よみうりランドのスペシャルライブは園内のどこで開催と告知された？','プールWAIの波のプールステージ',['太陽の広場','ジュエルミネーション広場','日テレらんらんホール'],'波のプールのステージで9月6日に開催すると告知された。',WAI);
+add('live','2026年11月の1stツアー先行応援上映会の映画館は？','新宿バルト9',['TOHOシネマズ新宿','新宿ピカデリー','グランドシネマサンシャイン 池袋'],'11月22日に新宿バルト9で2回の上映会。',MOV);
+add('live','2026年11月22日の1stツアーBlu-ray先行応援上映会で、1部と2部の舞台挨拶の順番はどう違った？','1部は上映後、2部は上映前',['1部は上映前、2部は上映後','両部とも上映前','両部とも上映後'],'公式の実施予定では1部は後、2部は前だった。',MOV);
+add('live','2026年11月22日の1stツアーBlu-ray先行応援上映会の来場記念品は何だった？','ポストカード',['缶バッジ','ステッカー','クリアファイル'],'1部と2部で柄の異なるポストカードが配布対象だった。',MOV);
+add('live','YouTube Fanfest Japan 2026でモナキが出演したのは何月何日？','10月29日',['10月27日','11月3日','11月22日'],'10月29日に東京ガーデンシアターで開催。',FANF);
+add('live','2026年6月2日のリリイベが行われたすみだ産業会館のホール名は？','サンライズホール',['サンシャインホール','スカイホール','ムーンライトホール'],'錦糸町のすみだ産業会館サンライズホール。',SUMIDA);
+add('live','6月2日のすみだ産業会館で、特典券1枚で参加できた特典会は？','ハイタッチ会',['個別2ショット会','個別サイン会','握手会'],'1枚でハイタッチ、2枚でグループショットとサイン色紙という案内。',SUMIDA);
+add('live','2026年12月23日開催予定の東京クリスマスライブ会場は？','Zepp DiverCity',['Zepp Haneda','豊洲PIT','Spotify O-EAST'],'東京公演はZepp DiverCityと告知された。',XMAS);
+add('live','2026年12月25日開催予定の大阪クリスマスライブ会場は？','Zepp Osaka Bayside',['Zepp Namba','大阪城ホール','なんばHatch'],'大阪公演はZepp Osaka Baysideと告知された。',XMAS);
+
+add('media','映画「BOSS／ボス」でじんが吹き替えを担当した役は？','スンテ',['ガンピョ','パノ','テギュ'],'本命候補のスンテ役。',BOSS);
+add('media','映画「BOSS／ボス」でおヨネが吹き替えを担当した役は？','ガンピョ',['スンテ','パノ','テギュ'],'対抗馬のガンピョ役。',BOSS);
+add('media','映画「BOSS／ボス」でケンケンが吹き替えた役は？','パノ',['ガンピョ','テギュ','スンテ'],'大穴候補のパノ役。',BOSS);
+add('media','映画「BOSS／ボス」でサカイJr.が担当したテギュの職業・立場は？','潜入警官',['料理人','弁護士','タクシー運転手'],'テギュは潜入捜査を行う警官という設定。',BOSS);
+add('media','映画「BOSS／ボス」で酒井一圭が吹き替えを担当した役は？','テス',['パノ','スンテ','テギュ'],'酒井一圭はテスというボス役。',BOSS);
+add('media','2026年6月30日のTikTok上半期トレンド大賞授賞式で賞を手渡したプレゼンターは？','ファーストサマーウイカ',['指原莉乃','あの','若槻千夏'],'ファーストサマーウイカがプレゼンターを務めた。',TIK);
+add('media','2026年6月のTikTok授賞式で「老ヨネ」として登場した芸人は？','COWCOW 多田健二',['COWCOW 善し','レイザーラモンRG','もう中学生'],'おかっぱと黄色い衣装の多田健二がサプライズ登場。',TIK);
+add('media','2026年のTikTokトレンド大賞でモナキが達成した史上初の記録は？','上半期と年間の大賞連続受賞',['3年連続大賞','全ての部門で受賞','海外部門と国内部門の同時受賞'],'上半期に続いて年間も大賞になった初めての受賞者。',TIK2);
+add('media','第68回日本レコード大賞でモナキが11月に受賞発表された賞は？','新人賞',['優秀作品賞','作曲賞','特別賞'],'2026年11月21日公式告知で新人賞受賞が発表された。',RECO);
+add('media','2026年11月13日に紅白初出場決定を知ったとき、モナキのメンバーは何をしていた？','Zepp追加公演のリハーサル',['MV撮影','ラジオ収録','ファンクラブイベント'],'11月13日午前のリハーサル中に知らされたと会見で明かした。',KOU);
+add('media','モナキが2026年8月6日にアンバサダー就任を発表したブランドの商品ジャンルは？','フェイスマスク',['ヘアカラー','香水','リップクリーム'],'LuLuLunはフェイスマスクブランド。',LULU);
+add('media','2026年にモナキがコラボした「荒野行動」は何周年記念だった？','9周年',['7周年','8周年','10周年'],'運営元の発表ではサービス開始9周年の企画だった。',GAME);
+add('media','2026年DAM年間カラオケランキングでデビュー曲が1位になった部門は？','デビューアーティスト楽曲部門',['アニメソング部門','演歌部門','洋楽部門'],'12月の発表会でデビューアーティスト楽曲部門1位が紹介された。',DAM);
+add('media','モナキ初のレギュラーラジオ番組の初回放送日は？','2026年7月4日',['2026年6月27日','2026年7月11日','2026年8月1日'],'TBSラジオで7月4日から放送開始。',TB);
+add('media','TBSラジオの初レギュラー番組は何分の枠でスタートした？','15分',['10分','20分','30分'],'土曜5時05分から5時20分までの15分枠。',TB);
+add('media','2ndシングルの個別オンライントーク会で使用すると告知されたアプリは？','WithLIVE',['Zoom','FaceTime','LINE LIVE'],'抽選に当選した人がWithLIVEで1対1のビデオ通話を行う。',TALK);
+add('media','2ndシングルの東京個別2ショット会の応募商品は何枚セット？','3枚',['1枚','2枚','4枚'],'A・B・Cタイプ3枚セットが対象。',TWO);
+
+const cats={all:['🎫','全ジャンル'],member:['💛','メンバー'],music:['💿','楽曲・CD'],live:['🎤','ライブ・ツアー'],media:['📻','メディア・歴史'],episode:['🎭','エピソード']};
+const app=document.querySelector('#app');
+let cat='all',length=10,questions=[],index=0,score=0,streak=0,maxStreak=0,selected=null,log=[],choices=[],retry=false,view='home';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const pool=()=>bank.filter(q=>cat==='all'||q.cat===cat);
+function getBest(){try{return JSON.parse(localStorage.getItem('monakama-best-v1')||'{}')}catch{return {}}}
+const key=()=>cat+'-'+Math.min(length,pool().length);
+function saveBest(){try{let b=getBest();b[key()]=Math.max(b[key()]||0,score);localStorage.setItem('monakama-best-v1',JSON.stringify(b))}catch{}}
+function goTop(){try{window.scrollTo(0,0);if(document.scrollingElement)document.scrollingElement.scrollTop=0;document.documentElement.scrollTop=0;document.body.scrollTop=0}catch(e){}}
+function home(){view='home';let p=pool(),n=Math.min(length,p.length),best=getBest()[key()];app.innerHTML='<section class="hero"><div class="stars" aria-hidden="true">✦ ✧ ✦</div><div class="eyebrow">モナキ非公式ファンクイズ</div><h1>モナカマ検定<span>ガチ勢編</span></h1><p>細かすぎるモナキ愛、試してみる？</p></section><h2 class="section-title">ジャンルを選ぶ</h2><div class="cats">'+Object.entries(cats).map(([k,v])=>'<button class="pick '+(cat===k?'active':'')+'" aria-pressed="'+(cat===k)+'" data-cat="'+k+'"><span class="cat-icon">'+v[0]+'</span><span>'+v[1]+'<small>'+bank.filter(x=>k==='all'||x.cat===k).length+'問</small></span></button>').join('')+'</div><h2 class="section-title">出題数</h2><div class="segments">'+(cat==="all"?[10,20,50,999]:[5,10,999]).map(x=>'<button data-length="'+x+'" aria-pressed="'+(length===x)+'" class="'+(length===x?'active':'')+'">'+(x===999?'全問':Math.min(x,p.length)+'問')+'</button>').join('')+'</div><button class="primary" id="start">検定スタート　✦</button><div class="records"><span>🏆 自己ベスト（'+n+'問）</span><b>'+(best==null?'未挑戦':best+' / '+n)+'</b></div>';app.querySelectorAll('[data-cat]').forEach(b=>b.onclick=()=>{cat=b.dataset.cat;length=cat==='all'?10:5;home()});app.querySelectorAll('[data-length]').forEach(b=>b.onclick=()=>{length=+b.dataset.length;home()});document.querySelector('#start').onclick=()=>start(); }
+function start(items){retry=!!items;questions=items?shuffle(items):shuffle(pool()).slice(0,length);index=score=streak=maxStreak=0;log=[];nextQuestion();goTop()}
+function nextQuestion(){view='quiz';selected=null;choices=shuffle([questions[index].a,...questions[index].wrong]);renderQuiz();goTop()}
+function renderQuiz(){let q=questions[index],done=selected!==null,ok=selected===q.a;app.innerHTML='<button class="quiet" id="quit">✕　ホームに戻る</button><div class="stats"><div><small>問題</small><b>'+(index+1)+'</b> / '+questions.length+'</div><div style="text-align:right"><small>正解数</small><b>'+score+'</b>　<span style="color:var(--orange)">⚡ '+streak+'連続</span></div></div><div class="bar" role="progressbar" aria-valuenow="'+(index+(done?1:0))+'" aria-valuemin="0" aria-valuemax="'+questions.length+'"><span style="width:'+((index+(done?1:0))/questions.length*100)+'%"></span></div><section class="question"><div class="tag">'+cats[q.cat][0]+' '+cats[q.cat][1]+'</div><h2>'+esc(q.q)+'</h2></section><div class="options">'+choices.map((x,i)=>'<button class="answer '+(done?(x===q.a?'correct':x===selected?'wrong':'dim'):'')+'" data-choice="'+i+'" '+(done?'disabled':'')+'><span class="letter">'+(done&&x===q.a?'✓':done&&x===selected?'✗':'ABCD'[i])+'</span><span>'+esc(x)+'</span></button>').join('')+'</div>'+(done?'<section class="feedback '+(!ok?'bad':'')+'" aria-live="polite"><strong>'+(ok?'大正解！ '+(streak>=3?'🔥 '+streak+'連続！':'✦'):'惜しい！')+'</strong><p>正解：'+esc(q.a)+'</p><p>'+esc(q.why)+'</p><a href="'+q.url+'" target="_blank" rel="noopener noreferrer">出典を確認</a></section><button type="button" class="primary" id="next">'+(index===questions.length-1?'結果を見る':'次の問題へ')+'</button>':'');document.querySelector('#quit').onclick=()=>{if(confirm('途中の検定を終了してホームに戻る？')){home();goTop()}};app.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>answer(choices[+b.dataset.choice]));if(done)app.querySelector('#next').onclick=advance}
+function answer(x){if(view!=='quiz'||selected!==null)return;selected=x;let q=questions[index],ok=x===q.a;if(ok){score++;streak++;maxStreak=Math.max(maxStreak,streak)}else streak=0;log.push({q,chosen:x,ok});renderQuiz();try{app.querySelector('#next').scrollIntoView({block:'end',behavior:'auto'})}catch(e){}}
+function celebrate(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;for(let i=0;i<35;i++){let e=document.createElement('i');e.className='confetti';e.style.left=Math.random()*100+'vw';e.style.background=['#ffde58','#ff9b5c','#80baff','#ff87b8'][i%4];e.style.animationDelay=Math.random()*.45+'s';e.style.setProperty('--drift',(Math.random()-.5)*220+'px');document.body.append(e);setTimeout(()=>e.remove(),2400)}}
+function advance(){
+  if(view!=='quiz'||selected===null)return;
+  if(index>=questions.length-1){showResults();return;}
+  index++;nextQuestion();
+}
+function showResults(){
+  const total=questions.length, pct=total?score/total:0,
+    rank=pct===1?'伝説のモナカマ':pct>=.8?'モナカマ博士':pct>=.6?'ガチ勢モナカマ':pct>=.4?'伸びしろモナカマ':'モナカマ研究生',
+    miss=log.filter(x=>!x.ok);
+  // Display the score first. Optional storage, animation and sharing must never prevent results.
+  app.innerHTML='<section class="result" id="result-panel" tabindex="-1"><div class="medal">'+(pct===1?'👑':pct>=.8?'🏆':pct>=.6?'🥇':'💎')+'</div><div class="eyebrow">検定結果</div><h2>'+rank+'</h2><div class="score">'+score+'<span> / '+total+' 問</span></div><p>'+(pct===1?'全問正解！モナキ愛がすごすぎる！':pct>=.8?'細かい知識までバッチリ。さすがガチ勢！':'間違えた問題を復習して、モナキ愛を深めよう！')+'</p><div class="summary"><div>正答率<b>'+Math.round(pct*100)+'%</b></div><div>最大連続正解<b>'+maxStreak+' 問</b></div></div></section><button type="button" class="primary" id="share">成績をコピー・シェア</button>'+(miss.length?'<button type="button" class="secondary" id="retry">間違えた '+miss.length+' 問を再挑戦</button>':'')+'<button type="button" class="secondary" id="back-home">別の問題に挑戦</button><h2 class="section-title">今回の答え合わせ</h2><div class="review" id="review-list"></div>';
+  view='result';
+  app.querySelector('#back-home').onclick=()=>{home();goTop()};
+  if(miss.length)app.querySelector('#retry').onclick=()=>start(miss.map(x=>x.q));
+  app.querySelector('#share').onclick=async()=>{const msg='モナカマ検定 ガチ勢編 🎫\n'+cats[cat][1]+' '+score+'/'+total+'問正解！\n称号：'+rank+'\n#モナカマ検定\n'+location.href.split('#')[0];try{if(navigator.share){await navigator.share({text:msg});return}await navigator.clipboard.writeText(msg);app.querySelector('#share').textContent='コピーできたよ！ ✓'}catch(e){if(e.name!=='AbortError')window.prompt('成績をコピーしてね',msg)}};
+  try{app.querySelector('#review-list').innerHTML=log.map((x,i)=>'<article><h3>'+(i+1)+'. '+esc(x.q.q)+'</h3>'+(!x.ok?'<p class="miss">あなたの回答：'+esc(x.chosen)+'</p>':'')+'<p class="right">✓ '+esc(x.q.a)+'</p><p>'+esc(x.q.why)+'</p><a href="'+x.q.url+'" target="_blank" rel="noopener noreferrer">出典を確認</a></article>').join('')}catch(e){console.error('Review display:',e)}
+  if(!retry){try{saveBest()}catch(e){}}
+  goTop();
+  try{requestAnimationFrame(()=>{if(view==='result'){goTop();try{app.querySelector('#result-panel').scrollIntoView({block:'start',behavior:'auto'})}catch(e){}}})}catch(e){}
+  if(pct>=.8){try{celebrate()}catch(e){}}
+}
+document.addEventListener('keydown',e=>{if(view==='quiz'&&selected===null&&['1','2','3','4'].includes(e.key))answer(choices[+e.key-1]);else if(view==='quiz'&&selected!==null&&e.key==='Enter'&&document.activeElement?.tagName!=='BUTTON')document.querySelector('#next')?.click()});home();
+</script></body></html>

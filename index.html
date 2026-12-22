@@ -984,9 +984,78 @@ body{background:#f7f7f4;animation:none;color:#263238;max-width:1000px;margin:aut
 .monakama-quiz-note{font-size:12px;color:#705c31;line-height:1.4;}
 .monakama-quiz-cta{flex-shrink:0;font-size:12px;font-weight:700;color:#76551d;}
 </style>
+<style id="mon-xmas-theme">
+/* 2026年12月22日～25日限定。カテゴリの色と予定データは変更しない。 */
+.mon-xmas-greeting{display:none}
+html.mon-xmas-season{
+  background:#124c3a;
+  background-image:radial-gradient(circle at 12px 11px,#ffffff40 1px,transparent 1.5px),
+  radial-gradient(circle at 28px 32px,#f5dca56b 1.3px,transparent 1.8px),
+  linear-gradient(155deg,#123d31 0%,#205e45 45%,#103d31 100%);
+  background-size:48px 48px,67px 67px,100% 100%;
+  background-attachment:fixed;
+}
+html.mon-xmas-season body{background:transparent;color:#243a30}
+html.mon-xmas-season .header-image-wrap{
+  box-sizing:border-box;padding:6px;border-radius:22px;border:1px solid #e7c779;
+  background:repeating-linear-gradient(135deg,#9b2038 0 10px,#fff3d8 10px 14px,#235d45 14px 24px,#fff3d8 24px 28px);
+  box-shadow:0 8px 24px #092d2455;
+}
+html.mon-xmas-season .header-image{border-radius:16px;background:#fffaf0;}
+html.mon-xmas-season .mon-xmas-greeting{
+  display:flex;align-items:center;justify-content:center;gap:9px;box-sizing:border-box;
+  width:min(100%,560px);margin:10px auto 0;padding:9px 8px;
+  background:linear-gradient(110deg,#8e2033,#b02e43,#8e2033);
+  color:#fff7e0;border:1px solid #eac97f;border-radius:12px;text-align:center;
+  font-family:Georgia,'Times New Roman',serif;font-size:clamp(17px,4.5vw,24px);
+  font-weight:700;letter-spacing:.035em;box-shadow:0 3px 10px #082a2450;
+}
+html.mon-xmas-season .mon-xmas-greeting span{color:#f7d78e;font-size:15px}
+html.mon-xmas-season .update-info{color:#fff6df}
+html.mon-xmas-season body>.description{color:#fff8e5!important;opacity:1!important}
+html.mon-xmas-season .schedule-section,html.mon-xmas-season .links-section{
+  background:#fffaf1;border:1px solid #d9b875;border-radius:16px;box-shadow:0 5px 18px #07271e35;
+}
+html.mon-xmas-season .links-section h2,html.mon-xmas-season .mon-panel h3{color:#8b2637}
+html.mon-xmas-season #monMonth{color:#17583d}
+html.mon-xmas-season .mon-week{color:#245840;background:#e9f1e6;border-radius:4px}
+html.mon-xmas-season .mon-week:first-child{color:#a52b40;background:#f9e7e7}
+html.mon-xmas-season .mon-week:nth-child(7){color:#28527f;background:#e9eef6}
+html.mon-xmas-season .mon-toolbar button[aria-pressed=true]{background:#951f35;border-color:#951f35;color:white}
+html.mon-xmas-season .mon-day[aria-pressed=true]{outline:2px solid #a6253b;background:#fff2e7}
+html.mon-xmas-season .mon-day.mon-today{border-color:#bc9036}
+html.mon-xmas-season .mon-day[aria-label^="2026-12-24 "],html.mon-xmas-season .mon-day[aria-label^="2026-12-25 "]{
+  border-color:#d6a84d;background:#fff7dc;
+}
+html.mon-xmas-season .mon-day[aria-label^="2026-12-24 "] strong,html.mon-xmas-season .mon-day[aria-label^="2026-12-25 "] strong{color:#a6253b}
+html.mon-xmas-season .mon-day:focus-visible,html.mon-xmas-season .mon-toolbar button:focus-visible{outline:2px solid #a6253b;outline-offset:2px}
+html.mon-xmas-season .mon-renewal{background:#eef4e8;border:1px solid #bcceaa;color:#254d35}
+html.mon-xmas-season .monakama-quiz-link{background:#fff8e4;border-color:#dfbc69;border-left:5px solid #a4253b;color:#7c2635}
+html.mon-xmas-season .monakama-quiz-note,html.mon-xmas-season .monakama-quiz-cta{color:#684b2a}
+html.mon-xmas-season .monakama-quiz-link:hover{background:#fff1cb}
+html.mon-xmas-season .mon-campaigns{border-top-color:#dbc285}
+html.mon-xmas-season .mon-campaigns details{background:#f5f3e6}
+html.mon-xmas-season .mon-dialog{border:2px solid #bc9036}
+html.mon-xmas-season .site-footer,html.mon-xmas-season .site-footer a{color:#f9ebc9}
+html.mon-xmas-season .site-footer{border-top-color:#ffffff40}
+</style>
+<script id="mon-xmas-clock">
+(function(){
+  const start=Date.parse('2026-12-22T00:00:00+09:00');
+  const end=Date.parse('2026-12-26T00:00:00+09:00');
+  function update(){
+    const now=Date.now();
+    document.documentElement.classList.toggle('mon-xmas-season',now>=start&&now<end);
+  }
+  update();
+  window.setInterval(update,30000);
+  document.addEventListener('visibilitychange',update);
+  window.addEventListener('pageshow',update);
+})();
+</script>
 </head>
 <body>
-<div class="header-image-wrap"><img alt="MONAKI FAN SCHEDULE モナカマ スケジュール" class="header-image" src="header.png"/></div><div class="update-info">📝 最終更新：2026.12.21</div>
+<div class="header-image-wrap"><img alt="MONAKI FAN SCHEDULE モナカマ スケジュール" class="header-image" src="header.png"/></div><div class="mon-xmas-greeting"><span aria-hidden="true">✦</span> Merry Christmas! <span aria-hidden="true">✦</span></div><div class="update-info">📝 最終更新：2026.12.21</div>
 <aside class="mon-renewal"><strong>お知らせ</strong><span>カレンダー表示へリニューアルしました！<br>予定をより見やすく、期間限定企画は専用欄にまとめました。</span></aside><p class="description" style="font-size:0.78rem;opacity:0.85;margin:8px 0 12px;">※ 正確な情報は必ず公式サイト等をご確認ください。</p>
 
 
